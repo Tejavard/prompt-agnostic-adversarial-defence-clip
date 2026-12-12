@@ -1,0 +1,7 @@
+torch>=2.0
+torchvision>=0.15
+open_clip_torch>=2.24
+numpy
+tqdm
+# AutoAttack is installed from GitHub (see README):
+#   pip install git+https://github.com/fra31/auto-attack

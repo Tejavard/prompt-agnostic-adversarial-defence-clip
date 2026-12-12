@@ -1,0 +1,45 @@
+{
+  "Vanilla Model": {
+    "clean_canonical": 99.83333349227905,
+    "clean_ensemble": 99.83333349227905,
+    "clean_prompt_std": 7.78671801526798e-06,
+    "robust_canonical": 42.16666519641876,
+    "robust_shifted_single": 43.00000071525574,
+    "robust_shifted_cw": 43.33333373069763,
+    "prompt_sensitivity_gap": 0.8333355188369751,
+    "robust_full_pipeline": 40.833333134651184
+  },
+  "Single-Prompt (TeCoA)": {
+    "clean_canonical": 100.0,
+    "clean_ensemble": 100.0,
+    "clean_prompt_std": 0.0,
+    "robust_canonical": 52.33333110809326,
+    "robust_shifted_single": 58.99999737739563,
+    "robust_shifted_cw": 54.83333468437195,
+    "prompt_sensitivity_gap": 6.666666269302368,
+    "robust_full_pipeline": 54.333335161209106
+  },
+  "PAAD (No Teacher)": {
+    "clean_canonical": 100.0,
+    "clean_ensemble": 100.0,
+    "clean_prompt_std": 0.0,
+    "robust_canonical": 49.33333396911621,
+    "robust_shifted_single": 50.333333015441895,
+    "robust_shifted_cw": 48.66666793823242,
+    "prompt_sensitivity_gap": 0.9999990463256836,
+    "robust_full_pipeline": 49.33333396911621
+  },
+  "PAAD (Ours Full)": {
+    "clean_canonical": 100.0,
+    "clean_ensemble": 100.0,
+    "clean_prompt_std": 0.0,
+    "robust_canonical": 73.33333492279053,
+    "robust_shifted_single": 74.16666746139526,
+    "robust_shifted_cw": 73.16666841506958,
+    "prompt_sensitivity_gap": 0.8333325386047363,
+    "robust_full_pipeline": 74.16666746139526,
+    "ablation_uniform": 74.16666746139526,
+    "ablation_entropy": 74.16666746139526,
+    "ablation_single": 74.16666746139526
+  }
+}
